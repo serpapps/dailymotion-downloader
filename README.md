@@ -1,4 +1,4 @@
-# Dailymotion Downloader (Browser Extension)
+# Dailymotion Video Downloader (Browser Extension)
 
 > Download supported Dailymotion videos as MP4 files for offline viewing.
 
@@ -12,7 +12,7 @@ Dailymotion Downloader is a browser extension for users who want a cleaner way t
 
 ## Links
 
-- :rocket: Get it here: [Dailymotion Downloader](https://serp.ly/dailymotion-downloader)
+- :rocket: Get it here: [Dailymotion Downloader](https://serp.ly/dailymotion-downloader?via=github)
 - :new: Latest release: [GitHub Releases](https://github.com/serpapps/dailymotion-downloader/releases/latest)
 - :question: Help center: [SERP Help](https://help.serp.co/en/)
 - :beetle: Report bugs: [GitHub Issues](https://github.com/serpapps/dailymotion-downloader/issues)
@@ -130,7 +130,7 @@ Navigate to the original Dailymotion.com video page first, then use the extensio
 - No credit card required for the trial
 - Unlimited downloads are available with a paid license
 
-Start here: [https://serp.ly/dailymotion-downloader](https://serp.ly/dailymotion-downloader)
+Start here: [https://serp.ly/dailymotion-downloader?via=github](https://serp.ly/dailymotion-downloader?via=github)
 
 ## Installation Instructions
 
