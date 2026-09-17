@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Video Downloader for Dailymotion</title>
+    <style id="serp-auth-boot-css">
+      #activationSection { display: none !important; }
+      body[data-auth-screen="visible"] #activationSection[data-serp-auth-ui="1"] { display: block !important; }
+    </style>
+    <script src="site-config.js"></script>
+    <link rel="stylesheet" href="styles/popup-enhanced.css" />
+  </head>
+  <body>
+    <div class="bg-orbit bg-orbit-a"></div>
+    <div class="bg-orbit bg-orbit-b"></div>
+
+    <div class="popup-shell">
+      <div id="bootSplash" class="boot-splash">Loading Dailymotion Downloader...</div>
+
+      <header class="header">
+        <div>
+          <p class="kicker">SERP Labs</p>
+          <h1>Dailymotion Downloader</h1>
+          <p class="subtitle">Detect video metadata and download available stream qualities from the active Dailymotion video page.</p>
+        </div>
+        <button id="refreshBtn" class="ghost-btn" type="button">Rescan</button>
+      </header>
+
+      <div id="trialBanner" class="trial-banner hidden"></div>
+
+      <section id="activationSection" class="activation-section"></section>
+
+      <main id="mainContent" class="main-content hidden">
+        <section class="stats-grid">
+          <div class="stat-card">
+            <span class="stat-label">Video</span>
+            <strong id="videoCount">0</strong>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Formats</span>
+            <strong id="formatCount">0</strong>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Selected</span>
+            <strong id="selectedQuality">-</strong>
+          </div>
+        </section>
+
+        <section id="videoCard" class="video-card hidden">
+          <div class="video-thumb-wrap">
+            <img id="videoThumb" class="video-thumb" alt="Video thumbnail" />
+          </div>
+          <div class="video-details">
+            <h2 id="videoTitle">No video detected</h2>
+            <p id="videoMeta" class="subline">Open a Dailymotion video page and click Rescan.</p>
+          </div>
+        </section>
+
+        <section class="panel-actions">
+          <button id="downloadSelectedBtn" class="primary-btn" type="button">Download Selected</button>
+        </section>
+
+        <section id="formatList" class="asset-list"></section>
+      </main>
+
+      <footer id="status" class="status info">Checking activation status...</footer>
+    </div>
+
+    <script src="logger.js"></script>
+    <script type="module" src="auth.js"></script>
+    <script defer src="popup.js"></script>
+    <script defer src="auth-ui.js"></script>
+    <script defer src="trial-banner.js"></script>
+    <script defer src="update-notifier.js"></script>
+</body>
+</html>
+
+
